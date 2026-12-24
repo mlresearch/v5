@@ -20,6 +20,7 @@ lastpage: 319
 page: 312-319
 order: 312
 cycles: false
+bibtex_author: Larochelle, Hugo and Erhan, Dumitru and Vincent, Pascal
 author:
 - given: Hugo
   family: Larochelle

@@ -19,6 +19,7 @@ lastpage: 495
 page: 488-495
 order: 488
 cycles: false
+bibtex_author: Shervashidze, Nino and Vishwanathan, SVN and Petri, Tobias and Mehlhorn, Kurt and Borgwardt, Karsten
 author:
 - given: Nino
   family: Shervashidze

@@ -22,6 +22,7 @@ lastpage: 407
 page: 400-407
 order: 400
 cycles: false
+bibtex_author: Mansinghka, Vikash and Roy, Daniel and Jonas, Eric and Tenenbaum, Joshua
 author:
 - given: Vikash
   family: Mansinghka

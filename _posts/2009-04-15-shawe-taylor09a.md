@@ -17,6 +17,7 @@ lastpage: 487
 page: 480-487
 order: 480
 cycles: false
+bibtex_author: Shawe-Taylor, John and Hardoon, David
 author:
 - given: John
   family: Shawe-Taylor
